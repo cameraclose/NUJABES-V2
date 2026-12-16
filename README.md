@@ -9,7 +9,7 @@ Si apre con un doppio click e suona.
 
 ## Come si usa
 
-1. Scarica `nujabes-v2.html`.
+1. Scarica `index.html`.
 2. Aprilo con un doppio click (Chrome, Safari, Firefox: funziona anche da `file://`).
 3. Clicca una volta sulla pagina: il browser chiede di attivare l'audio.
 4. Scegli una base ritmica nella sezione KIT e premi PLAY.
