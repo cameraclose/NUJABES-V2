@@ -3,7 +3,7 @@
 **by Alessio Guarino** · groove box nel browser: **un solo file HTML**, nessuna libreria, nessuna installazione, nessuna chiamata di rete.
 Si apre con un doppio click e suona.
 
-**Versione v1.0.0** · [Demo online](https://cameraclose.github.io/NUJABES-V2/)
+**Versione v1.0.0** · [NUJABES V2](https://cameraclose.github.io/NUJABES-V2/)
 
 ---
 
